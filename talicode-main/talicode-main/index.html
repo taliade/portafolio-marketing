@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="assets/images/tali_run.png" as="image">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TALIDECODE | Arquitecta Digital</title>
+    <meta name="description" content="Construyo sistemas que venden por vos 24/7. Automatización, funnels y CRM para escalar tu negocio.">
+
+    <!-- ========= FAVICON (rutas corregidas) ========= -->
+    <link rel="icon" type="image/png" href="assets/icons/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="shortcut icon" href="assets/icons/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="assets/icons/site.webmanifest" />
+    <meta name="apple-mobile-web-app-title" content="TALIDECODE" />
+    <meta name="theme-color" content="#7ED7A6" />
+
+    <!-- ========= SEO + OPEN GRAPH ========= -->
+    <meta property="og:title" content="TALIDECODE | Arquitecta Digital">
+    <meta property="og:description" content="Sistemas que venden por vos 24/7. Automatización, funnels y CRM.">
+    <meta property="og:image" content="https://www.talidecode.com/assets/icons/apple-touch-icon.png">
+    <meta property="og:url" content="https://www.talidecode.com">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5JTEEYWSX9"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-5JTEEYWSX9');
+    </script>
+
+    <!-- ========= FUENTES ========= -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "wiq2u6ki45");
+</script>
+    
+    <!-- ========= CSS ========= -->
+    <link rel="stylesheet" href="style/styles.css">
+
+    <!-- ========= NAVEGACIÓN AGÉNTICA (DATOS ESTRUCTURADOS) ========= -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "TALIDECODE",
+      "url": "https://www.talidecode.com",
+      "logo": "https://www.talidecode.com/assets/icons/apple-touch-icon.png",
+      "image": "https://www.talidecode.com/assets/icons/apple-touch-icon.png",
+      "description": "Construyo sistemas que venden por vos 24/7. Automatización, funnels y CRM para escalar tu negocio.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "AR"
+      },
+      "founder": {
+        "@type": "Person",
+        "name": "Talia A. Rodrigues",
+        "jobTitle": "Arquitecta Digital",
+        "sameAs": [
+          "https://www.instagram.com/tali_code/",
+          "https://www.linkedin.com/in/talia-rodrigues-20/",
+          "https://github.com/taliade"
+        ]
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Funnels de Venta"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Automatizaciones"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Mentorías"
+          }
+        }
+      ],
+      "potentialAction": {
+        "@type": "Action",
+        "name": "Quiero mi diagnóstico digital",
+        "target": "https://www.talidecode.com/pages/contacto.html"
+      }
+    }
+    </script>
+    <script src="js/hero-canvas.js" defer></script>
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <!-- ========= HEADER ========= -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <span class="logo-dot"></span>
+                <span class="logo-text">talidecode</span>
+            </a>
+
+            <div class="nav-menu">
+                <a href="#servicios">Servicios</a>
+                <a href="#sobre-mi">Sobre mí</a>
+                <a href="pages/contacto.html">Contacto</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="pages/contacto.html" class="btn-nav">Quiero mi diagnóstico</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+                    <i class="fas fa-moon" id="themeIcon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Abrir menú de navegación" aria-expanded="false" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html">Inicio</a>
+            <a href="#servicios" onclick="toggleMenu()">Servicios</a>
+            <a href="#sobre-mi" onclick="toggleMenu()">Sobre mí</a>
+            <a href="pages/contacto.html" onclick="toggleMenu()">Contacto</a>
+            <a href="https://wa.me/5491157956919?text=Hola%20Tali%2C%20quiero%20mi%20diagn%C3%B3stico%20digital.%20Me%20gustar%C3%ADa%20revisar%20c%C3%B3mo%20mejorar%20mi%20web%2C%20WhatsApp%20o%20sistema%20de%20ventas.%20Vengo%20desde%20tu%20web." target="_blank" class="btn-nav" style="margin-top: 1rem; text-align: center; display: block;">Quiero mi diagnóstico</a>
+        </div>
+    </header>
+
+    <!-- ========= HERO INTERACTIVO ========= -->
+    <section class="interactive-hero">
+        <div class="hero-container">
+            <div class="hero-left">
+                <span class="brand-tag">
+                    <span class="tag-dot"></span> LANDING PAGES • AUTOMATIZACIONES • SISTEMAS DE VENTAS
+                </span>
+                <h1 class="brand-title">
+                    Convertí tu web,<br>
+                    redes y WhatsApp<br>
+                    <span class="pink-word">en un sistema que capta clientes</span>
+                </h1>
+                <p class="brand-desc">
+                    Creo landing pages, automatizaciones y sistemas digitales simples para que profesionales, emprendedores y pequeñas marcas reciban más consultas, respondan mejor y vendan con más orden.
+                </p>
+
+                <div class="hero-ctas">
+                    <a href="https://wa.me/5491157956919?text=Hola%20Tali%2C%20quiero%20mi%20diagn%C3%B3stico%20digital.%20Me%20gustar%C3%ADa%20revisar%20c%C3%B3mo%20mejorar%20mi%20web%2C%20WhatsApp%20o%20sistema%20de%20ventas.%20Vengo%20desde%20tu%20web." target="_blank" class="btn-brand btn-primary-brand">
+                        Quiero mi diagnóstico digital <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="pages/portafolio.html" class="btn-brand btn-secondary-brand">
+                        Ver casos reales <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <p class="hero-microcopy" style="font-size: 0.85rem; color: var(--text-muted); margin-top: 1rem; font-weight: 500;">
+                    Sesión de Claridad Digital · 45 minutos · Diagnóstico concreto y próximos pasos.
+                </p>
+            </div>
+
+            <div class="hero-right">
+                <div class="canvas-container">
+                    <!-- HTML panel flotante (arriba izquierda) -->
+                    <div class="floating-panel code-html-panel">
+                        <div class="panel-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <pre><code><span class="tag">&lt;header</span> <span class="attr">class=</span><span class="val">"hero"</span><span class="tag">&gt;</span>
+  <span class="tag">&lt;h1&gt;</span>Tu negocio<span class="tag">&lt;/h1&gt;</span>
+  <span class="tag">&lt;p&gt;</span>Sistema digital<span class="tag">&lt;/p&gt;</span>
+<span class="tag">&lt;/header&gt;</span></code></pre>
+                    </div>
+
+                    <canvas id="heroCanvas"></canvas>
+
+                    <!-- JS panel flotante (abajo izquierda) -->
+                    <div class="floating-panel code-js-panel">
+                        <div class="panel-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <pre><code><span class="keyword">function</span> <span class="function">automatizar</span>() {
+  <span class="keyword">const</span> tiempo = <span class="keyword">ahorrar</span>();
+  <span class="keyword">const</span> clientes = <span class="keyword">atraer</span>();
+  <span class="keyword">return</span> crecimiento;
+}</code></pre>
+                    </div>
+
+                    <!-- Analytics panel flotante (abajo derecha) -->
+                    <div class="floating-panel analytics-panel">
+                        <div class="analytics-header">
+                            <span>RESULTADOS REALES</span>
+                            <span class="badge">+127%</span>
+                        </div>
+                        <div class="analytics-value">Más conversiones</div>
+                        <div class="chart-container">
+                            <svg class="mini-chart" viewBox="0 0 100 30">
+                                <path d="M0,25 Q15,10 30,22 T60,5 T90,15 T100,2" fill="none" stroke="#7BC4AA" stroke-width="2.5" />
+                                <circle cx="100" cy="2" r="3" fill="#7BC4AA" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-explore">
+            <i class="fa-solid fa-computer-mouse"></i>
+            <span>Desliza para explorar</span>
+            <i class="fa-solid fa-chevron-down scroll-arrow"></i>
+        </div>
+    </section>
+
+    <!-- ========= SECCIÓN: PARA QUIÉN ES ========= -->
+    <section class="for-who-section">
+        <div class="section-container" style="max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 2rem;">
+            <div style="text-align: center;">
+                <span class="mini-tag" style="background: rgba(255, 123, 165, 0.1); color: var(--brand-pink); padding: 0.4rem 0.8rem; border-radius: 50px; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">Público Objetivo</span>
+                <h2 class="section-title text-center" style="margin-top: 1rem; font-family: 'Space Grotesk', sans-serif; font-size: 2.2rem; font-weight: 800; color: var(--text-primary);">¿Para quién es esta sesión?</h2>
+            </div>
+            
+            <p style="font-size: 1.15rem; line-height: 1.7; color: var(--text-muted); text-align: center; max-width: 750px; margin: 0 auto;">
+                La Sesión de Claridad Digital está pensada para personas que ya tienen una propuesta, servicio o negocio, pero sienten que su presencia digital no está ayudando lo suficiente a captar consultas o vender.
+            </p>
+            
+            <div style="background: var(--bg-card); border: 1px solid var(--border); border-radius: 24px; padding: 2.5rem; box-shadow: var(--shadow); margin-top: 1rem;">
+                <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 1.3rem; font-weight: 800; color: var(--text-primary); margin-bottom: 1.5rem;">Esta sesión es para vos si:</h3>
+                <ul class="for-who-list">
+                    <li><i class="fas fa-check-circle"></i> <span>Tenés una web, Instagram o WhatsApp, pero no recibís suficientes consultas.</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Vendés servicios, asesorías, clases, productos digitales o soluciones profesionales.</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Sentís que tu presencia digital está desordenada.</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>No sabés qué mejorar primero: web, textos, WhatsApp, formulario, automatización o estrategia.</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Querés una mirada técnica y comercial, no solo diseño bonito.</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Necesitás próximos pasos claros antes de invertir en una web completa o automatización.</span></li>
+                </ul>
+            </div>
+            
+            <div style="text-align: center; margin-top: 1.5rem;">
+                <a href="https://wa.me/5491157956919?text=Hola%20Tali%2C%20quiero%20mi%20diagn%C3%B3stico%20digital.%20Me%20gustar%C3%ADa%20revisar%20c%C3%B3mo%20mejorar%20mi%20web%2C%20WhatsApp%20o%20sistema%20de%20ventas.%20Vengo%20desde%20tu%20web." target="_blank" class="btn-brand btn-primary-brand" style="padding: 1rem 2.2rem; font-size: 1.1rem; display: inline-flex; align-items: center; gap: 0.8rem;">
+                    Quiero mi diagnóstico digital <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========= SECCIÓN 2: COMPARACIÓN ========= -->
+    <section class="comparison-section" id="diferencia">
+        <div class="section-container">
+            <h2 class="section-title text-center">La diferencia entre una <span class="highlight-gray">web bonita</span> y un <span class="highlight-pink">sistema digital</span>.</h2>
+            <div class="comparison-grid">
+                <div class="comparison-card card-bad">
+                    <div class="card-icon"><i class="fas fa-times-circle"></i></div>
+                    <h3>UNA WEB BONITA</h3>
+                    <ul>
+                        <li><i class="fas fa-xmark"></i> Solo se ve bien</li>
+                        <li><i class="fas fa-xmark"></i> No genera clientes</li>
+                        <li><i class="fas fa-xmark"></i> No automatiza nada</li>
+                        <li><i class="fas fa-xmark"></i> No te da claridad</li>
+                    </ul>
+                </div>
+                
+                <div class="comparison-vs">VS</div>
+                
+                <div class="comparison-card card-good">
+                    <div class="card-icon"><i class="fas fa-check-circle"></i></div>
+                    <h3>UNA WEB QUE VENDE</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Atrae clientes 24/7</li>
+                        <li><i class="fas fa-check"></i> Automatiza procesos</li>
+                        <li><i class="fas fa-check"></i> Te ahorra tiempo</li>
+                        <li><i class="fas fa-check"></i> Te da resultados</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========= SECCIÓN 3: CÓMO TRABAJO ========= -->
+    <section class="process-section" id="proceso-landing">
+        <div class="section-container">
+            <h2 class="section-title text-center">Cómo trabajo</h2>
+            <p class="section-subtitle text-center">Un proceso claro de 5 pasos diseñado para automatizar tu éxito.</p>
+            
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+                <div class="timeline-steps">
+                    <div class="timeline-step">
+                        <div class="step-num-badge">1</div>
+                        <div class="step-content">
+                            <h3>Estrategia</h3>
+                            <p>Analizamos tu embudo de ventas actual y definimos las metas comerciales de tu ecosistema.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-num-badge">2</div>
+                        <div class="step-content">
+                            <h3>Diseño</h3>
+                            <p>Creamos interfaces de conversión con micro-animaciones premium orientadas a captar la atención.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-num-badge">3</div>
+                        <div class="step-content">
+                            <h3>Desarrollo</h3>
+                            <p>Escribimos código nativo optimizado para SEO, garantizando una carga veloz e integraciones seguras.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-num-badge">4</div>
+                        <div class="step-content">
+                            <h3>Automatización</h3>
+                            <p>Sincronizamos tu CRM, flujos de correo y respuestas automáticas de WhatsApp para delegar las tareas repetitivas.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-num-badge">5</div>
+                        <div class="step-content">
+                            <h3>Capacitación</h3>
+                            <p>Te entrego dashboards interactivos y te enseño a leer tus datos para tomar decisiones sin dependencias.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========= SECCIÓN 4: SERVICIOS ========= -->
+    <section class="services-section" id="servicios">
+        <div class="section-container">
+            <h2 class="section-title text-center">Cómo podemos trabajar</h2>
+            <p class="section-subtitle text-center">Tres ofertas concretas para ordenar tu presencia online y captar consultas de forma predecible.</p>
+            
+            <div class="services-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 3.5rem;">
+                <!-- Oferta 1: Sesión de Claridad Digital -->
+                <div class="service-card" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%;">
+                    <div>
+                        <div class="service-icon icon-pink"><i class="fas fa-search"></i></div>
+                        <h3>Sesión de Claridad Digital</h3>
+                        <p>Diagnóstico estratégico de 45 minutos para revisar tu presencia digital, detectar errores de conversión y definir qué deberías mejorar primero para conseguir más consultas.</p>
+                        <ul class="service-features" style="list-style: none; margin: 1.5rem 0; padding: 0; font-size: 0.9rem; color: var(--text-muted); display: flex; flex-direction: column; gap: 0.6rem;">
+                            <li><i class="fas fa-check" style="color: var(--brand-pink); margin-right: 0.5rem;"></i> Revisión de web, redes o sistema actual.</li>
+                            <li><i class="fas fa-check" style="color: var(--brand-pink); margin-right: 0.5rem;"></i> Análisis de propuesta de valor.</li>
+                            <li><i class="fas fa-check" style="color: var(--brand-pink); margin-right: 0.5rem;"></i> Revisión del recorrido del cliente.</li>
+                            <li><i class="fas fa-check" style="color: var(--brand-pink); margin-right: 0.5rem;"></i> Detección de fricciones de conversión.</li>
+                            <li><i class="fas fa-check" style="color: var(--brand-pink); margin-right: 0.5rem;"></i> Recomendaciones priorizadas y próximos pasos.</li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/5491157956919?text=Hola%20Tali%2C%20quiero%20mi%20diagn%C3%B3stico%20digital.%20Me%20gustar%C3%ADa%20revisar%20c%C3%B3mo%20mejorar%20mi%20web%2C%20WhatsApp%20o%20sistema%20de%20ventas.%20Vengo%20desde%20tu%20web." target="_blank" class="btn-brand btn-primary-brand" style="margin-top: 1.5rem; justify-content: center; width: 100%;">
+                        Quiero mi diagnóstico digital <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Oferta 2: Sistema Digital de Ventas -->
+                <div class="service-card" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%;">
+                    <div>
+                        <div class="service-icon icon-mint"><i class="fas fa-rocket"></i></div>
+                        <h3>Sistema Digital de Ventas</h3>
+                        <p>Diseño e implementación de una estructura simple para captar consultas y ordenar tu proceso comercial: landing page, WhatsApp, formulario, automatización inicial y seguimiento.</p>
+                        <ul class="service-features" style="list-style: none; margin: 1.5rem 0; padding: 0; font-size: 0.9rem; color: var(--text-muted); display: flex; flex-direction: column; gap: 0.6rem;">
+                            <li><i class="fas fa-check" style="color: var(--brand-mint); margin-right: 0.5rem;"></i> Landing page o página de venta.</li>
+                            <li><i class="fas fa-check" style="color: var(--brand-mint); margin-right: 0.5rem;"></i> Botón de WhatsApp optimizado.</li>
+                            <li><i class="fas fa-check" style="color: var(--brand-mint); margin-right: 0.5rem;"></i> Formulario simple y automatización básica.</li>
+                            <li><i class="fas fa-check" style="color: var(--brand-mint); margin-right: 0.5rem;"></i> Integración con calendario o reserva.</li>
+                            <li><i class="fas fa-check" style="color: var(--brand-mint); margin-right: 0.5rem;"></i> Guía de uso y pautas de conversión.</li>
+                        </ul>
+                    </div>
+                    <a href="pages/contacto.html#agenda" class="btn-brand btn-primary-brand" style="margin-top: 1.5rem; justify-content: center; width: 100%; background: var(--brand-mint); box-shadow: 0 4px 14px rgba(123, 196, 170, 0.3);">
+                        Quiero revisar mi sistema de ventas <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Oferta 3: Optimización y Soporte Mensual -->
+                <div class="service-card" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%;">
+                    <div>
+                        <div class="service-icon icon-yellow"><i class="fas fa-gears"></i></div>
+                        <h3>Optimización y Soporte Mensual</h3>
+                        <p>Acompañamiento para mejorar, actualizar y optimizar tu sistema digital sin que tengas que resolver todo sola/o.</p>
+                        <ul class="service-features" style="list-style: none; margin: 1.5rem 0; padding: 0; font-size: 0.9rem; color: var(--text-muted); display: flex; flex-direction: column; gap: 0.6rem;">
+                            <li><i class="fas fa-check" style="color: var(--brand-yellow); margin-right: 0.5rem;"></i> Ajustes en web y mejora de textos.</li>
+                            <li><i class="fas fa-check" style="color: var(--brand-yellow); margin-right: 0.5rem;"></i> Revisión de consultas y optimización de CTAs.</li>
+                            <li><i class="fas fa-check" style="color: var(--brand-yellow); margin-right: 0.5rem;"></i> Cambios menores y soporte directo.</li>
+                            <li><i class="fas fa-check" style="color: var(--brand-yellow); margin-right: 0.5rem;"></i> Revisión periódica de formularios o WhatsApp.</li>
+                            <li><i class="fas fa-check" style="color: var(--brand-yellow); margin-right: 0.5rem;"></i> Reporte simple de mejoras implementadas.</li>
+                        </ul>
+                    </div>
+                    <a href="pages/contacto.html" class="btn-brand btn-primary-brand" style="margin-top: 1.5rem; justify-content: center; width: 100%; background: var(--brand-yellow); box-shadow: 0 4px 14px rgba(255, 200, 61, 0.3);">
+                        Quiero optimizar mi sistema digital <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========= SECCIÓN 5: POR QUÉ PUEDO AYUDARTE ========= -->
+    <section class="authority-section" id="sobre-mi">
+        <div class="authority-container">
+            <div style="text-align: center;">
+                <span class="mini-tag" style="background: rgba(123, 196, 170, 0.1); color: var(--brand-mint); padding: 0.4rem 0.8rem; border-radius: 50px; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">Sobre Mí</span>
+                <h2 class="section-title text-center" style="margin-top: 1rem; font-family: 'Space Grotesk', sans-serif; font-size: 2.2rem; font-weight: 800;">Por qué puedo ayudarte</h2>
+            </div>
+            
+            <div class="authority-grid">
+                <div class="authority-card">
+                    <img src="assets/images/avatar.png" alt="Talia Rodrigues, Analista Programadora" class="avatar-img" style="width: 150px; height: 150px; border-radius: 50%; border: 3px solid var(--brand-mint); box-shadow: 0 0 20px rgba(123, 196, 170, 0.2);" loading="lazy">
+                    <div style="text-align: center;">
+                        <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 1.3rem; font-weight: 800; margin-bottom: 0.2rem;">Talia Rodrigues</h3>
+                        <p style="color: var(--brand-mint); font-size: 0.88rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">Analista Programadora & Docente</p>
+                    </div>
+                </div>
+                
+                <div>
+                    <p style="font-size: 1.1rem; line-height: 1.7; color: var(--text-muted); margin-bottom: 1.5rem;">
+                        Soy Talia Rodrigues, analista programadora, desarrolladora de aplicaciones y docente. Combino desarrollo web, automatización, UX y estrategia comercial para ayudarte a convertir ideas sueltas en sistemas digitales claros, funcionales y vendibles.
+                    </p>
+                    <ul class="authority-list">
+                        <li><i class="fas fa-check-circle"></i> Desarrollo web y frontend.</li>
+                        <li><i class="fas fa-check-circle"></i> Automatizaciones simples para negocios.</li>
+                        <li><i class="fas fa-check-circle"></i> Diseño de flujos de captación.</li>
+                        <li><i class="fas fa-check-circle"></i> Optimización de páginas y CTAs.</li>
+                        <li><i class="fas fa-check-circle"></i> Experiencia docente explicando tecnología de forma clara.</li>
+                        <li><i class="fas fa-check-circle"></i> Enfoque práctico: menos vueltas, más acción.</li>
+                    </ul>
+                    
+                    <div style="margin-top: 2rem;">
+                        <a href="https://wa.me/5491157956919?text=Hola%20Tali%2C%20quiero%20mi%20diagn%C3%B3stico%20digital.%20Me%20gustar%C3%ADa%20revisar%20c%C3%B3mo%20mejorar%20mi%20web%2C%20WhatsApp%20o%20sistema%20de%20ventas.%20Vengo%20desde%20tu%20web." target="_blank" class="btn-brand btn-primary-brand">
+                            Quiero mi diagnóstico digital <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========= SECCIÓN 6: CTA FINAL ========= -->
+    <section class="cta-final-section">
+        <div class="cta-container">
+            <h2>¿Listo para ordenar tu presencia digital?</h2>
+            <p>Detectamos qué está frenando tu presencia digital y definimos el primer paso para ordenar tu sistema de ventas.</p>
+            <a href="https://wa.me/5491157956919?text=Hola%20Tali%2C%20quiero%20mi%20diagn%C3%B3stico%20digital.%20Me%20gustar%C3%ADa%20revisar%20c%C3%B3mo%20mejorar%20mi%20web%2C%20WhatsApp%20o%20sistema%20de%20ventas.%20Vengo%20desde%20tu%20web." target="_blank" class="btn-brand btn-primary-brand btn-lg">
+                Quiero mi diagnóstico digital <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 TALIDECODE — Hecho con ❤️ + código</p>
+    </footer>
+
+</body>
+</html>

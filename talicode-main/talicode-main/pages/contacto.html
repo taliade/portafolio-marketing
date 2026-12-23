@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | TALIDECODE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../style/styles.css">
+    <link rel="stylesheet" href="../style/contacto.css">
+    <!-- ========= FAVICON ========= -->
+    <link rel="icon" type="image/png" href="../assets/icons/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+    <link rel="shortcut icon" href="../assets/icons/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="../assets/icons/site.webmanifest" />
+    <meta name="apple-mobile-web-app-title" content="TALIDECODE" />
+    <meta name="theme-color" content="#7ED7A6" />
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5JTEEYWSX9"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-5JTEEYWSX9');
+    </script>
+
+    <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "wiq2u6ki45");
+</script>
+
+    <!-- ========= NAVEGACIÓN AGÉNTICA (DATOS ESTRUCTURADOS) ========= -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ContactPage",
+      "name": "Contacto | TALIDECODE",
+      "description": "Formas de contacto con Talia A. Rodrigues (TALIDECODE) para obtener un diagnóstico digital de automatización y funnels.",
+      "url": "https://www.talidecode.com/pages/contacto.html",
+      "mainEntity": {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué incluye la asesoría?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Incluye una videollamada de 45 minutos donde analizamos tu situación actual y definimos próximos pasos concretos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Necesito tener una web para reservar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Podemos trabajar desde una idea inicial o desde un negocio ya en funcionamiento."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿La asesoría queda grabada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, opcionalmente puede grabarse para que puedas revisarla luego."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Trabajas con automatizaciones?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Diseño sistemas digitales, automatizaciones, funnels, CRM y soluciones personalizadas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puedo contratar el desarrollo luego?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. La asesoría puede servir como punto de partida para un proyecto más grande."
+            }
+          }
+        ]
+      }
+    }
+    <script src="../js/script.js" defer></script>
+</head>
+<body>
+
+    <!-- ========= HEADER ========= -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="../index.html" class="logo">
+                <span class="logo-dot"></span>
+                <span class="logo-text">talidecode</span>
+            </a>
+            <div class="nav-menu">
+                <a href="servicios.html">Servicios</a>
+                <a href="../index.html#sobre-mi">Sobre mí</a>
+                <a href="contacto.html" class="active">Contacto</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="contacto.html" class="btn-nav">Quiero mi diagnóstico</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+                    <i class="fas fa-moon" id="themeIcon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Abrir menú de navegación" aria-expanded="false" onclick="toggleMenu()">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="../index.html">Inicio</a>
+            <div class="has-submenu">
+                <button class="submenu-btn" onclick="toggleSubmenu(event)">
+                    <a href="servicios.html" class="submenu-main-link">Servicios</a>
+                    <span class="arrow" id="arrow">▼</span>
+                </button>
+                <div class="submenu" id="submenu">
+                    <a href="ebook.html">📘 Ebook</a>
+                    <a href="producto-bootcamp.html">⚙️ Taller GHL</a>
+                    <a href="funnels.html">🚀 Funnels</a>
+                </div>
+            </div>
+            <a href="../index.html#sobre-mi">Sobre mí</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="https://wa.me/5491157956919?text=Hola%20Tali%2C%20quiero%20mi%20diagn%C3%B3stico%20digital.%20Me%20gustar%C3%ADa%20revisar%20c%C3%B3mo%20mejorar%20mi%20web%2C%20WhatsApp%20o%20sistema%20de%20ventas.%20Vengo%20desde%20tu%20web." target="_blank" class="btn-nav" style="margin-top: 1rem; text-align: center; display: block;">Quiero mi diagnóstico</a>
+        </div>
+    </header>
+
+    <!-- ========= HERO BLOOM STYLE ========= -->
+    <section class="contacto-hero">
+        <div class="hero-bloom-card">
+
+            <!-- LADO IZQUIERDO: Texto -->
+            <div class="bloom-left">
+                <span class="retro-tag">
+                    <span class="tag-dot"></span> Hablemos · Respuesta en 24 hs
+                </span>
+                <h1 class="retro-title">Hablemos de tu sistema digital de ventas</h1>
+                <p class="bloom-desc">
+                    En una Sesión de Claridad Digital revisamos qué está frenando tus consultas, qué oportunidades hay para mejorar y cuál sería el primer paso más inteligente para tu negocio.
+                </p>
+
+                <!-- Canales rápidos (Sección 2 - Contacto rápido) -->
+                <div class="quick-contacts" style="display: flex; flex-direction: column; gap: 1rem; margin-top: 2rem;">
+                    <a href="https://wa.me/5491157956919?text=Hola%20Tali%2C%20quiero%20mi%20diagn%C3%B3stico%20digital.%20Me%20gustar%C3%ADa%20revisar%20c%C3%B3mo%20mejorar%20mi%20web%2C%20WhatsApp%20o%20sistema%20de%20ventas.%20Vengo%20desde%20tu%20web." target="_blank" class="btn-retro btn-primary-retro" style="justify-content: center; font-size: 1.1rem; padding: 1.1rem 2rem; width: 100%; box-sizing: border-box;">
+                        Quiero mi diagnóstico digital por WhatsApp <i class="fab fa-whatsapp" style="font-size: 1.3rem; margin-left: 0.5rem;"></i>
+                    </a>
+                    <a href="#agenda" class="btn-retro btn-secondary-retro" style="justify-content: center; font-size: 1.1rem; padding: 1.1rem 2rem; width: 100%; box-sizing: border-box; background: rgba(167, 139, 250, 0.1); border-color: rgba(167, 139, 250, 0.4); color: var(--text-primary);">
+                        Reservar mi Sesión de Claridad Digital <i class="fas fa-calendar-alt" style="margin-left: 0.5rem;"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- LADO DERECHO: Escena plastilina -->
+            <div class="bloom-right">
+                <div class="bloom-scene">
+                    <!-- Nubes -->
+                    <div class="sky-cloud cloud-1"></div>
+                    <div class="sky-cloud cloud-2"></div>
+
+                    <!-- Colinas -->
+                    <div class="hill hill-back"></div>
+                    <div class="hill hill-front"></div>
+
+                    <!-- Sobre de email volando -->
+                    <div class="envelope-scene">
+                        <div class="envelope">
+                            <div class="envelope-flap"></div>
+                            <div class="envelope-body"></div>
+                            <div class="envelope-heart">💌</div>
+                        </div>
+                        <div class="trail t1"></div>
+                        <div class="trail t2"></div>
+                        <div class="trail t3"></div>
+                    </div>
+
+                    <!-- Burbuja chat -->
+                    <div class="chat-bubble bubble-1">
+                        <span>💬</span>
+                    </div>
+                    <div class="chat-bubble bubble-2">
+                        <span>✨</span>
+                    </div>
+
+                    <!-- Sparkles -->
+                    <div class="sparkle sp1">✨</div>
+                    <div class="sparkle sp2">⭐</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========= SECCIÓN 3: RESERVA DE ASESORÍA STRATEGICA ========= -->
+    <section class="agenda-section" id="agenda">
+        <div class="agenda-card">
+            <div class="agenda-left">
+                <span class="mini-tag"><span class="dot-live"></span> Agenda abierta</span>
+                <h2 class="retro-title-small">Reserva tu <span class="italic-em">Sesión de Claridad Digital</span></h2>
+                <p>
+                    Analizamos tu presencia digital, identificamos oportunidades concretas y definimos el primer paso más inteligente para tu negocio.
+                </p>
+
+                <ul class="agenda-list">
+                    <li><i class="fas fa-circle-check"></i> Videollamada 1 a 1</li>
+                    <li><i class="fas fa-circle-check"></i> Diagnóstico técnico y comercial</li>
+                    <li><i class="fas fa-circle-check"></i> Recomendaciones de optimización</li>
+                    <li><i class="fas fa-circle-check"></i> Análisis de fricción de conversión</li>
+                    <li><i class="fas fa-circle-check"></i> Próximos pasos priorizados</li>
+                    <li><i class="fas fa-circle-check"></i> Grabación opcional</li>
+                </ul>
+            </div>
+
+            <div class="agenda-right">
+                <!-- Promo Beacons Card -->
+                <div class="calendar-mockup" style="height:440px; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding: 2.5rem; background: rgba(167, 139, 250, 0.05); border: 1px solid rgba(167, 139, 250, 0.2); border-radius: 24px;">
+                    <div style="font-size: 3.5rem; margin-bottom: 1.5rem; filter: drop-shadow(0 10px 20px rgba(167, 139, 250, 0.3));">🗓️</div>
+                    <h3 style="font-family: 'Poppins', sans-serif; font-size: 1.4rem; font-weight: 800; color: var(--text-primary); margin-bottom: 1rem;">Sesión de Claridad Digital</h3>
+                    <p style="font-size: 0.95rem; color: var(--text-muted); line-height: 1.6; max-width: 280px; margin-bottom: 2rem;">Elegí el día y horario que mejor te convenga a través de nuestra plataforma de Beacons.</p>
+                    <a href="https://shop.beacons.ai/talidecode_hub/6ad9e991-8412-4291-9232-a61961ebc968" target="_blank" rel="noopener noreferrer" class="btn-retro btn-primary-retro" style="width: 100%; box-sizing: border-box; justify-content: center;">
+                        Reservar mi Sesión de Claridad Digital <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 1.2rem; line-height: 1.4; max-width: 320px;">
+                        Duración estimada: 45 minutos. Valor: USD 50.<br>Salís con un diagnóstico claro, oportunidades detectadas y próximos pasos concretos.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ========= SECCIÓN 5: PREGUNTAS FRECUENTES (FAQ) ========= -->
+    <section class="faq">
+        <div class="section-head-center">
+            <h2 class="retro-title-small">Preguntas <span class="italic-em">frecuentes</span></h2>
+        </div>
+        <div class="faq-list">
+            <details class="faq-item">
+                <summary>¿Qué incluye la Sesión de Claridad?</summary>
+                <p>Incluye una videollamada de 45 minutos donde analizamos tu presencia digital y definimos próximos pasos concretos.</p>
+            </details>
+            <details class="faq-item">
+                <summary>¿Necesito tener una web para reservar?</summary>
+                <p>No. Podemos trabajar desde una idea inicial o desde un negocio ya en funcionamiento.</p>
+            </details>
+            <details class="faq-item">
+                <summary>¿La sesión queda grabada?</summary>
+                <p>Sí, opcionalmente puede grabarse para que puedas revisarla luego.</p>
+            </details>
+            <details class="faq-item">
+                <summary>¿Trabajas con automatizaciones?</summary>
+                <p>Sí. Diseño sistemas digitales, automatizaciones, funnels, CRM y soluciones personalizadas.</p>
+            </details>
+            <details class="faq-item">
+                <summary>¿Puedo contratar el desarrollo luego?</summary>
+                <p>Sí. La Sesión de Claridad puede servir como punto de partida para un proyecto más grande.</p>
+            </details>
+        </div>
+    </section>
+
+    <!-- ========= SECCIÓN 4: REDES SOCIALES (MOVIDA AL FINAL) ========= -->
+    <section class="connect-section" style="border-top: 1px solid var(--border); padding-top: 4rem;">
+        <div class="connect-card">
+            <h2 class="retro-title-small">Seguime en <span class="italic-em">mis redes</span></h2>
+            <p>Comparto desarrollo web, automatización, sistemas digitales, contenido educativo y proyectos en construcción.</p>
+            
+            <div class="social-icons-row" style="display:flex; justify-content:center; gap:1.5rem; margin: 2rem 0; flex-wrap:wrap;">
+                <a href="https://www.instagram.com/tali_code/" target="_blank" class="social-icon-link link-ig" aria-label="Instagram de TaliCode" style="font-size:2rem; width:60px; height:60px; display:flex; justify-content:center; align-items:center; border-radius:50%; background:var(--bg-body); border:1px solid var(--border); transition:all 0.3s;"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@tali_code" target="_blank" class="social-icon-link link-tt" aria-label="TikTok de TaliCode" style="font-size:2rem; width:60px; height:60px; display:flex; justify-content:center; align-items:center; border-radius:50%; background:var(--bg-body); border:1px solid var(--border); transition:all 0.3s;"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.linkedin.com/in/talia-rodrigues-20/" target="_blank" class="social-icon-link link-ln" aria-label="LinkedIn de Talia Rodrigues" style="font-size:2rem; width:60px; height:60px; display:flex; justify-content:center; align-items:center; border-radius:50%; background:var(--bg-body); border:1px solid var(--border); transition:all 0.3s;"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.youtube.com/@TaliDeCode" target="_blank" class="social-icon-link link-yt" aria-label="YouTube de TaliCode" style="font-size:2rem; width:60px; height:60px; display:flex; justify-content:center; align-items:center; border-radius:50%; background:var(--bg-body); border:1px solid var(--border); transition:all 0.3s;"><i class="fab fa-youtube"></i></a>
+                <a href="https://github.com/taliade" target="_blank" class="social-icon-link link-gh" aria-label="GitHub de Talia Rodrigues" style="font-size:2rem; width:60px; height:60px; display:flex; justify-content:center; align-items:center; border-radius:50%; background:var(--bg-body); border:1px solid var(--border); transition:all 0.3s;"><i class="fab fa-github"></i></a>
+            </div>
+
+            <a href="https://beacons.ai/talidecode_hub" target="_blank" rel="noopener noreferrer" class="btn-retro btn-primary-retro" style="justify-content: center; display: inline-flex;">
+                Ver todas mis redes <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- ========= SECCIÓN FINAL ========= -->
+    <section class="cta-final">
+        <h2>Todo gran sistema<br><em>empieza con una conversación.</em></h2>
+        <p class="cta-sub" style="margin-bottom: 0.8rem;">Te leo, te escucho y te ayudo a encontrar la mejor solución para tu proyecto.</p>
+        <p class="cta-sub" style="font-weight: 600; margin-bottom: 2rem;">Si prefieres escribir directamente: 📧 hola@talidecode.com</p>
+        <a href="mailto:hola@talidecode.com" class="btn-retro btn-primary-retro" style="justify-content: center;">
+            Escribirme por Email <i class="fas fa-envelope"></i>
+        </a>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 TALIDECODE — Hecho con ❤️ + código</p>
+    </footer>
+
+</body>
+</html>

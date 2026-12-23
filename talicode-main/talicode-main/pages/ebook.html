@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ebook | TALIDECODE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../style/styles.css">
+    <link rel="stylesheet" href="../style/ebook.css">
+    <!-- ========= FAVICON ========= -->
+    <link rel="icon" type="image/png" href="../assets/icons/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+    <link rel="shortcut icon" href="../assets/icons/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="../assets/icons/site.webmanifest" />
+    <meta name="apple-mobile-web-app-title" content="TALIDECODE" />
+    <meta name="theme-color" content="#7ED7A6" />
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5JTEEYWSX9"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-5JTEEYWSX9');
+    </script>
+
+    <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "wiq2u6ki45");
+</script>
+
+    <!-- ========= NAVEGACIÓN AGÉNTICA (DATOS ESTRUCTURADOS) ========= -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ebook: Automatizá tu negocio sin código",
+      "description": "Aprende a automatizar tu negocio paso a paso sin escribir código. Notion + plantillas descargables + explicaciones visuales.",
+      "image": "https://www.talidecode.com/assets/images/ebook-mockup.png",
+      "offers": {
+        "@type": "Offer",
+        "price": "17.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pay.hotmart.com/K105205954B"
+      },
+      "brand": {
+        "@type": "Brand",
+        "name": "TALIDECODE"
+      },
+      "mainEntity": {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Para quién es este ebook?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Para emprendedores, coaches y agencias que quieren automatizar su negocio sin contratar a alguien."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Necesito conocimientos técnicos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. El ebook está pensado para empezar desde cero. Si sabés usar internet, podés aplicarlo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿En qué formato lo recibo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Recibís un PDF de más de 80 páginas + acceso a la versión Notion con todas las plantillas bonus."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Hay garantía?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, tenés 7 días de garantía. Si no te convence, te devuelvo el 100%."
+            }
+          }
+        ]
+      }
+    }
+    </script>
+</head>
+<body>
+
+    <!-- ========= HEADER ========= -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="../index.html" class="logo">
+                <span class="logo-dot"></span>
+                <span class="logo-text">talidecode</span>
+            </a>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+                    <i class="fas fa-moon" id="themeIcon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Abrir menú de navegación" aria-expanded="false" onclick="toggleMenu()">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="../index.html">Inicio</a>
+            <div class="has-submenu">
+                <button class="submenu-btn" onclick="toggleSubmenu(event)">
+                    <a href="servicios.html" class="submenu-main-link">Servicios</a>
+                    <span class="arrow" id="arrow">▼</span>
+                </button>
+                <div class="submenu" id="submenu">
+                    <a href="ebook.html">📘 Ebook</a>
+                    <a href="producto-bootcamp.html">⚙️ Taller GHL</a>
+                    <a href="funnels.html">🚀 Funnels</a>
+                </div>
+            </div>
+            <a href="../index.html#sobre-mi">Sobre mí</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="https://wa.me/5491157956919?text=Hola%20Tali%2C%20quiero%20mi%20diagn%C3%B3stico%20digital.%20Me%20gustar%C3%ADa%20revisar%20c%C3%B3mo%20mejorar%20mi%20web%2C%20WhatsApp%20o%20sistema%20de%20ventas.%20Vengo%20desde%20tu%20web." target="_blank" class="btn-nav" style="margin-top: 1rem; text-align: center; display: block;">Quiero mi diagnóstico</a>
+        </div>
+    </header>
+
+    <!-- ========= HERO ========= -->
+    <section class="ebook-hero">
+        <div class="hero-left">
+            <span class="retro-tag">
+                <span class="tag-dot"></span> Ebook digital · Nuevo
+            </span>
+            <h1 class="retro-title">Automatizá <br>tu negocio <br><span class="gradient-word">sin código.</span></h1>
+            <p class="hero-desc">
+                Una guía práctica paso a paso para construir tu propio sistema de ventas automático. 
+                Plantillas, flujos y checklist listos para usar hoy mismo.
+            </p>
+
+            <div class="hero-ctas">
+                <a href="#comprar" class="btn-retro btn-primary-retro">
+                    Comprar Ebook <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contenido" class="btn-retro btn-secondary-retro">
+                    Ver contenido
+                </a>
+            </div>
+
+            <div class="hero-chips">
+                <span class="chip"><i class="fas fa-check"></i> Acceso inmediato</span>
+                <span class="chip"><i class="fas fa-star"></i> +80 páginas</span>
+                <span class="chip"><i class="fas fa-gift"></i> Plantillas bonus</span>
+            </div>
+        </div>
+
+        <!-- ESPACIO MOCKUP PRINCIPAL -->
+        <div class="hero-right">
+            <div class="mockup-box mockup-main">
+                <!-- 👇 REEMPLAZAR por <img src="../assets/images/ebook-mockup.png" alt="Mockup Ebook"> -->
+                <div class="placeholder">
+                    <i class="fas fa-image"></i>
+                    <p>Mockup Principal</p>
+                    <small>Subí tu imagen acá<br>(../assets/images/ebook-mockup.png)</small>
+                </div>
+            </div>
+            <!-- Decoraciones pastel -->
+            <div class="deco-cloud dc1"></div>
+            <div class="deco-cloud dc2"></div>
+            <div class="deco-sparkle ds1">✨</div>
+            <div class="deco-sparkle ds2">⭐</div>
+        </div>
+    </section>
+
+    <!-- ========= QUÉ INCLUYE (Pick your content) ========= -->
+    <section class="ebook-content" id="contenido">
+        <div class="section-head-center">
+            <h2 class="retro-title-small">Pick your <span class="italic-em">chapter</span></h2>
+            <p>Todo lo que vas a aprender adentro — sin relleno, directo al grano.</p>
+        </div>
+
+        <div class="content-grid">
+
+            <div class="content-card card-peach">
+                <span class="card-tag">📖 Capítulo 1</span>
+                <!-- ESPACIO MOCKUP 1 -->
+                <div class="mockup-box mockup-small">
+                    <div class="placeholder">
+                        <i class="fas fa-image"></i>
+                        <small>Preview cap. 1</small>
+                    </div>
+                </div>
+                <h3>Fundamentos de Automatización</h3>
+                <p>Qué es un sistema, cómo pensar en flujos y por qué esto cambia tu negocio.</p>
+            </div>
+
+            <div class="content-card card-mint">
+                <span class="card-tag">📖 Capítulo 2</span>
+                <div class="mockup-box mockup-small">
+                    <div class="placeholder">
+                        <i class="fas fa-image"></i>
+                        <small>Preview cap. 2</small>
+                    </div>
+                </div>
+                <h3>Tu primer funnel paso a paso</h3>
+                <p>Landing, captura de leads, email inicial y WhatsApp automático.</p>
+            </div>
+
+            <div class="content-card card-lilac">
+                <span class="card-tag">📖 Capítulo 3</span>
+                <div class="mockup-box mockup-small">
+                    <div class="placeholder">
+                        <i class="fas fa-image"></i>
+                        <small>Preview cap. 3</small>
+                    </div>
+                </div>
+                <h3>CRM y seguimiento inteligente</h3>
+                <p>Pipeline, tags, segmentación y cómo NO perder un solo lead.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========= BENEFICIOS ========= -->
+    <section class="benefits">
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="b-icon">🎯</div>
+                <h3>Directo al grano</h3>
+                <p>Sin rellenos. Cada capítulo aplicable al día siguiente.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="b-icon">🧩</div>
+                <h3>Plantillas reales</h3>
+                <p>Notion + Google Sheets + scripts listos para copiar.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="b-icon">🔄</div>
+                <h3>Actualizaciones</h3>
+                <p>Nuevas versiones sin pagar de más, para siempre.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="b-icon">💬</div>
+                <h3>Comunidad</h3>
+                <p>Acceso al grupo privado para consultar dudas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========= MOCKUP GRANDE SHOWCASE ========= -->
+    <section class="showcase">
+        <div class="showcase-content">
+            <span class="mini-tag"><span class="dot-live"></span> Vista interior</span>
+            <h2 class="retro-title-small">Así se ve <span class="italic-em">por dentro</span></h2>
+            <p>Diseño limpio, visual y pensado para implementar rápido. Cada página es una acción concreta.</p>
+            <ul class="showcase-list">
+                <li><i class="fas fa-circle-check"></i> 80+ páginas ilustradas</li>
+                <li><i class="fas fa-circle-check"></i> 12 plantillas descargables</li>
+                <li><i class="fas fa-circle-check"></i> Ejemplos reales de clientes</li>
+                <li><i class="fas fa-circle-check"></i> Versión PDF + Notion</li>
+            </ul>
+        </div>
+        <div class="showcase-visual">
+            <!-- ESPACIO MOCKUP GRANDE INTERIOR -->
+            <div class="mockup-box mockup-wide">
+                <div class="placeholder">
+                    <i class="fas fa-image"></i>
+                    <p>Mockup Interior</p>
+                    <small>Subí tu imagen acá<br>(../assets/images/ebook-interior.png)</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========= COMPRA / PRICING ========= -->
+    <section class="pricing" id="comprar">
+        <div class="pricing-card">
+            <div class="pricing-badge">🔥 Lanzamiento</div>
+            <h2>Ebook Completo</h2>
+            <div class="price-row">
+                <span class="price-old">$49</span>
+                <span class="price-new">$17</span>
+                <span class="price-tag">USD</span>
+            </div>
+            <p class="price-desc">Pago único · Acceso inmediato · Actualizaciones de por vida</p>
+
+            <ul class="price-features">
+                <li><i class="fas fa-circle-check"></i> PDF descargable (+80 págs)</li>
+                <li><i class="fas fa-circle-check"></i> Versión Notion navegable</li>
+                <li><i class="fas fa-circle-check"></i> 12 plantillas bonus</li>
+                <li><i class="fas fa-circle-check"></i> Checklist de implementación</li>
+                <li><i class="fas fa-circle-check"></i> Acceso a comunidad privada</li>
+                <li><i class="fas fa-circle-check"></i> Soporte por email</li>
+            </ul>
+
+            <a href="https://pay.hotmart.com/K105205954B" class="btn-retro btn-primary-retro btn-full">
+                Comprar ahora <i class="fas fa-arrow-right"></i>
+            </a>
+
+            <div class="trust-row">
+                <span><i class="fas fa-shield-halved"></i> Pago seguro</span>
+                <span><i class="fas fa-rotate-left"></i> Garantía 7 días</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========= FAQ ========= -->
+    <section class="faq">
+        <div class="section-head-center">
+            <h2 class="retro-title-small">Preguntas <span class="italic-em">frecuentes</span></h2>
+        </div>
+
+        <div class="faq-list">
+            <details class="faq-item">
+                <summary>¿Para quién es este ebook?</summary>
+                <p>Para emprendedores, coaches y agencias que quieren automatizar su negocio sin contratar a alguien.</p>
+            </details>
+            <details class="faq-item">
+                <summary>¿Necesito conocimientos técnicos?</summary>
+                <p>No. El ebook está pensado para empezar desde cero. Si sabés usar internet, podés aplicarlo.</p>
+            </details>
+            <details class="faq-item">
+                <summary>¿En qué formato lo recibo?</summary>
+                <p>Recibís un PDF de más de 80 páginas + acceso a la versión Notion con todas las plantillas bonus.</p>
+            </details>
+            <details class="faq-item">
+                <summary>¿Hay garantía?</summary>
+                <p>Sí, tenés 7 días de garantía. Si no te convence, te devuelvo el 100%.</p>
+            </details>
+        </div>
+    </section>
+
+    <!-- ========= CTA FINAL ========= -->
+    <section class="cta-final">
+        <h2>Empezá a automatizar <em>hoy.</em></h2>
+        <p class="cta-sub">Por el precio de 2 cafés, tenés el sistema completo.</p>
+        <a href="https://pay.hotmart.com/K105205954B" class="btn btn-dark btn-xl">
+            Comprar Ebook — $17 - $ 27.834 <i class="fas fa-arrow-right"></i>
+        </a>
+    </section>
+
+    <footer class="footer">
+        <p>© 2024 TALIDECODE — Hecho con ❤️ + código</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
