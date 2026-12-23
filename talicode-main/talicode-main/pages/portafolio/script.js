@@ -664,15 +664,39 @@ function initThreeScene() {
 function initUnseenInteractions() {
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-  // Aura luminosa siguiendo al cursor
+  // Aura luminosa + anillo editorial estilo Unseen siguiendo al cursor con inercia
   const aura = document.createElement('div');
   aura.className = 'cursor-aura';
   aura.setAttribute('aria-hidden', 'true');
   document.body.appendChild(aura);
 
+  const ring = document.createElement('div');
+  ring.className = 'cursor-ring';
+  ring.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(ring);
+
+  let mouseX = window.innerWidth / 2;
+  let mouseY = window.innerHeight / 2;
+  let ringX = mouseX;
+  let ringY = mouseY;
+  let pointerVisible = false;
+
+  // Inercia de scroll para skew/peel-back estilo Unseen Projects
+  let lastScrollY = window.scrollY;
+  let scrollSkew = 0;
+
   window.addEventListener('pointermove', (e) => {
+    mouseX = e.clientX;
+    mouseY = e.clientY;
+    pointerVisible = true;
     aura.style.opacity = '1';
-    aura.style.transform = `translate3d(${e.clientX}px, ${e.clientY}px, 0) translate(-50%, -50%)`;
+    aura.style.transform = `translate3d(${mouseX}px, ${mouseY}px, 0) translate(-50%, -50%)`;
+
+    const overCard = e.target.closest('.project-card');
+    const overInteractive = e.target.closest('a, button, .tool-badge');
+
+    ring.classList.toggle('is-hidden-on-card', Boolean(overCard));
+    ring.classList.toggle('is-hover-interactive', Boolean(!overCard && overInteractive));
 
     // Spotlight + tilt 3D sutil en tarjetas
     const card = e.target.closest('.project-card, .diff-card');
@@ -695,6 +719,38 @@ function initUnseenInteractions() {
       card.style.transform = '';
     }
   });
+
+  function updateKineticLoop() {
+    if (pointerVisible) {
+      ringX += (mouseX - ringX) * 0.16;
+      ringY += (mouseY - ringY) * 0.16;
+      ring.style.opacity = '1';
+      ring.style.left = `${ringX}px`;
+      ring.style.top = `${ringY}px`;
+    }
+
+    const currentScrollY = window.scrollY;
+    const delta = currentScrollY - lastScrollY;
+    lastScrollY = currentScrollY;
+
+    const targetSkew = Math.max(Math.min(delta * 0.08, 3.5), -3.5);
+    scrollSkew += (targetSkew - scrollSkew) * 0.14;
+
+    if (Math.abs(scrollSkew) > 0.02) {
+      projectsGrid.querySelectorAll('.project-card:not(:hover)').forEach((card) => {
+        card.style.transform = `perspective(1000px) skewY(${scrollSkew.toFixed(2)}deg)`;
+      });
+    } else if (Math.abs(delta) === 0 && Math.abs(scrollSkew) <= 0.02) {
+      projectsGrid.querySelectorAll('.project-card:not(:hover)').forEach((card) => {
+        if (card.style.transform.includes('skewY')) {
+          card.style.transform = '';
+        }
+      });
+    }
+
+    requestAnimationFrame(updateKineticLoop);
+  }
+  requestAnimationFrame(updateKineticLoop);
 }
 
 function initScrollReveal() {
