@@ -754,7 +754,7 @@ function initUnseenInteractions() {
 }
 
 function initScrollReveal() {
-  const targets = document.querySelectorAll('.stack-wrapper, .section-header, .diff-card, .contact-card');
+  const targets = document.querySelectorAll('.stack-wrapper, .section-header, .diff-card, .process-card, .contact-card');
   targets.forEach((el) => el.classList.add('reveal-item'));
 
   if (!('IntersectionObserver' in window)) {

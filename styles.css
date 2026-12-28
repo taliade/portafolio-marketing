@@ -868,6 +868,42 @@ body::before {
 }
 
 /* =========================================================
+   SECCIÓN 4.5: PROCESO DE TRABAJO
+   ========================================================= */
+.process-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.15rem;
+}
+
+.process-card {
+  position: relative;
+  overflow: hidden;
+  padding: 1.5rem;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-card);
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.process-card:hover {
+  border-color: var(--accent-secondary);
+  transform: translateY(-3px);
+}
+
+@media (min-width: 640px) {
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .process-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* =========================================================
    SECCIÓN 5: CONTACTO & CIERRE
    ========================================================= */
 .contact-card {
@@ -1052,8 +1088,14 @@ body::before {
    FOOTER
    ========================================================= */
 .site-footer {
-  padding-block: 2rem;
+  padding-block: 2rem 5rem;
   border-top: 1px solid var(--border-card);
+}
+
+@media (min-width: 640px) {
+  .site-footer {
+    padding-block: 2rem;
+  }
 }
 
 .footer-inner {
